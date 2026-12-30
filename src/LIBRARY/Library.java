@@ -36,5 +36,30 @@ public class Library {
 
 
       }
+      public void DeleteBook(int n){
+        
+        Book fb=null;
+        for(Book i : book){
+            if(i.getbookid()==n){
+                fb=i;
+                break;
+            }
+        }
+        if(fb!= null){
+           book.remove(fb);
+           System.out.println("The Book is Removed");
+        }
+        else{
+            System.out.println("Book  NOT EXISTS !");
+        }
+        // for(Book i : book){
+        //     if(i.getbookid()==n){
+        //         book.remove(n);
+        //     }
+        // }
+     }
+          
+      
+
 
 }
