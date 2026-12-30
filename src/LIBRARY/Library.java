@@ -58,6 +58,23 @@ public class Library {
         //     }
         // }
      }
+
+     public void regstudent(Students s){
+
+             for(Students p : student)
+             {
+                if(p.getsid()==s.getsid())
+                {
+                    System.out.println("Student is already regrsted !");
+                    return;
+                }
+             }
+
+
+        student.add(s);
+        System.out.println("Student regestered Successfully !");
+       
+     }
           
       
 
