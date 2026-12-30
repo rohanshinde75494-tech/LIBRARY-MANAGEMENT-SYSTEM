@@ -113,6 +113,7 @@ public class Library {
                 }
             }
             if(foundbook==null){
+                System.out.println("Book is not Available");
                 return;
             }
             if(!foundbook.getisAvailable()){
@@ -123,13 +124,40 @@ public class Library {
             foundbook.setisAvailable(false);
             foundstudent.issuebook();
 
+            System.out.println("The book issued successfully");
+
            
             
 
 
      }
-          
+
+     public void returnbook(int sid, int bookid){
+         
+        Book foundbook=null;
+        Students foundstudent=null;
+        for(Students s : student){
+            if(s.getsid()==sid){
+                foundstudent=s;
+            }
+        }
+         if(foundstudent==null) {
+                System.out.println("Student id is not found ");
+                return;
+        for(Book b : book){
+            if(b.getbookid()==bookid){
+                foundbook=b;
+            }
+            if(foundbook==null){
+                System.out.println("Book id is not Available ");
+            }
+        }
+
+
+     }
+    }
+
       
 
 
-}
+
