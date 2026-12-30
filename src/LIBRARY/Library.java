@@ -75,6 +75,14 @@ public class Library {
         System.out.println("Student regestered Successfully !");
        
      }
+
+
+     public void viewallstudents(){
+        for(Students s : student){
+            System.out.println(s);
+            System.out.println("======================================");
+        }
+     }
           
       
 

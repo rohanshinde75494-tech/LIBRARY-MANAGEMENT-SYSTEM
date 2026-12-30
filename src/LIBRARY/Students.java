@@ -11,6 +11,15 @@ public class Students {
     this.sname=sname;
     this.email=email;
    }
+
+   public void displaysthdent(){
+          
+        System.out.println("Student Id : "+this.sid);
+        System.out.println("Studdent Name : "+this.sname);
+        System.out.println("Student Email : "+this.email);
+        System.out.println("Book Issues : "+this.issuedbooks);  
+
+   }
        public int getsid(){
         return this.sid;
        }
