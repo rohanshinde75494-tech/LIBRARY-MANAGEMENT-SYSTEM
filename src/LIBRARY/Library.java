@@ -78,10 +78,55 @@ public class Library {
 
 
      public void viewallstudents(){
+          if(student.isEmpty()){
+            System.out.println("There is no student who Registered");
+          }
+
+
         for(Students s : student){
             System.out.println(s);
             System.out.println("======================================");
         }
+     }
+
+     public void issuebook(int sid ,int bookid){
+        Book foundbook=null;
+        Students foundstudent=null;
+        
+           for(Students s : student)
+            {
+                if(s.getsid()==sid){
+                   foundstudent =s;
+                   break;
+                }
+            }  
+            if(foundstudent==null) {
+                System.out.println("Student is not Regestered yet ");
+                return;
+            }
+            boolean presentbook=false;  
+            for(Book b : book){
+                if(b.getbookid()==bookid){
+                    
+                        foundbook=b;
+                        return;
+                }
+            }
+            if(foundbook==null){
+                return;
+            }
+            if(!foundbook.getisAvailable()){
+                System.out.println("Book is Already Issued");
+                return;
+            }
+
+            foundbook.setisAvailable(false);
+            foundstudent.issuebook();
+
+           
+            
+
+
      }
           
       
