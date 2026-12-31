@@ -156,6 +156,21 @@ public class Library {
          foundbook.setisAvailable(true);
          foundstudent.returnbook();
        }  
+
+       public void issuedbooks(){
+     boolean found=false;
+        for(Book b : book){
+            
+            if(!b.getisAvailable()){
+            System.out.println(b);
+            found=true;
+            }
+        }
+        if(!found){
+            System.out.println("No book is Issued !");
+
+        }
+       }
 }   
 
 

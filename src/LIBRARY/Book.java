@@ -50,5 +50,6 @@ public class Book {
         else{
             System.out.println("Book Status : Issued");
         }
+        System.out.println("==============================================");
     }
 }
