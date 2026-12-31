@@ -125,12 +125,7 @@ public class Library {
             foundstudent.issuebook();
 
             System.out.println("The book issued successfully");
-
-           
-            
-
-
-     }
+         }
 
      public void returnbook(int sid, int bookid){
          
@@ -144,20 +139,24 @@ public class Library {
          if(foundstudent==null) {
                 System.out.println("Student id is not found ");
                 return;
+         }
         for(Book b : book){
             if(b.getbookid()==bookid){
                 foundbook=b;
             }
             if(foundbook==null){
                 System.out.println("Book id is not Available ");
+                return;
             }
-        }
-
-
-     }
-    }
-
-      
+         }
+         if(foundbook.getisAvailable()){
+                System.out.println("Book is available");
+                return;
+         }
+         foundbook.setisAvailable(true);
+         foundstudent.returnbook();
+       }  
+}   
 
 
 
