@@ -16,7 +16,7 @@ public class Library {
             System.out.println("There are no books available in Library");
            }
         for(Book i : book){
-            System.out.println(i);
+            i.displaybook();
         }
       }
 

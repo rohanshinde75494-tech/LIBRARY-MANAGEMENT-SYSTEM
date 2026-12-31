@@ -1,6 +1,63 @@
+import java.util.*;
+
+import LIBRARY.*;
+import LIBRARY.Book;
+import LIBRARY.Library;
+
 public class main {
     public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n;
+        Library lib=new Library();        
+        System.out.println("=========================LIBRARY MANAGEMENT SYSTEM=============================");
+        System.out.println("1.Add Book");
+        System.out.println("2.View All Book");
+        System.out.println("3.Search Book");
+        System.out.println("4.Delete Book");
+        System.out.println("5.Register Student");
+        System.out.println("6.View All Students");
+        System.out.println("7.Issue Book");
+        System.out.println("8.Return Book");
+        System.out.println("9.View Issued Books ");
+        System.out.println("10.Exit");
+         
+        do{
+            System.out.println("=====================================================");
+            System.out.println("=====================================================");
+              System.out.print("Enter your Choice : ");
+         n=sc.nextInt();
+
+        switch(n){
+            case 1 : System.out.println("You Selected Add Book");
+            break;
+            case 2 : System.out.println("View All Books Selected");
+                     lib.viewAllBooks();
+            break;
+        }
         
+        if(n==1){
+            System.out.print("Enter Book id : ");
+            int bid=sc.nextInt();
+            System.out.print("Enter Book Name : ");
+            String bname=sc.next();
+            System.out.print("Enter author name : ");
+            String aname=sc.next();
+            Book b=new Book(bid,bname,aname);
+            lib.addBook(b);
+
+
+        }
+
+        }
+        while(n!=10);
+        {
+            sc.close();
+            System.out.println("Invalid choice");
+        }
+
+
+
+
          
 
     }

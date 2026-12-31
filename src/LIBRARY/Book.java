@@ -5,11 +5,11 @@ public class Book {
   private  String bookname;
    private String authorname;
   private  boolean isAvailable;
-    Book(int bookid,String bookname,String authorname,boolean isAvailable){
+   public Book(int bookid,String bookname,String authorname){
         this.bookid=bookid;
         this.bookname=bookname;
         this.authorname=authorname;
-        this.isAvailable=isAvailable;
+        
     }
 
     public int getbookid(){
