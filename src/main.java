@@ -49,6 +49,14 @@ public class main {
              break;
              case 7 : System.out.println("Issue Book Selected ");
              break;
+             case 8 : System.out.println("Return Book Selected ");
+             break;
+             case 9 : System.out.println("View Issued Books ");
+                      lib.issuedbooks();
+            break;
+            default : System.out.println("Enter Valid NO ");
+            break;
+
 
 
         }
@@ -74,18 +82,25 @@ public class main {
                 lib.regstudent(s);
              }
              if(n==7){
-                System.out.print("Enter Book id : ");
+                System.out.print("Enter Book ID : ");
                 int bid=sc.nextInt();
-                System.out.print("Enter Student Id : ");
+                System.out.print("Enter Student ID : ");
                 int sid = sc.nextInt();
                 lib.issuebook(sid,bid);
+             }
+             if(n==8){
+                System.out.print("Enter Book ID : ");
+                int bid=sc.nextInt();
+                System.out.print("Enter Student ID : ");
+                int sid=sc.nextInt();
+                lib.returnbook(sid,bid);
              }
 
         }
         while(n!=10);
         {
             sc.close();
-            System.out.println("Invalid choice");
+            System.out.println("--------------EXIT SELECTED--------------");
         }
 
 

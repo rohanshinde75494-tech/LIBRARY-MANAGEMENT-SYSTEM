@@ -137,6 +137,7 @@ public class Library {
         for(Students s : student){
             if(s.getsid()==sid){
                 foundstudent=s;
+                break;
             }
         }
          if(foundstudent==null) {
@@ -146,14 +147,16 @@ public class Library {
         for(Book b : book){
             if(b.getbookid()==bookid){
                 foundbook=b;
+                break;
             }
+        }
             if(foundbook==null){
                 System.out.println("Book id is not Available ");
                 return;
             }
-         }
+         
          if(foundbook.getisAvailable()){
-                System.out.println("Book is available");
+                System.out.println("Book is Already Available");
                 return;
          }
          foundbook.setisAvailable(true);
@@ -165,7 +168,7 @@ public class Library {
         for(Book b : book){
             
             if(!b.getisAvailable()){
-            System.out.println(b);
+            b.displaybook();
             found=true;
             }
         }
