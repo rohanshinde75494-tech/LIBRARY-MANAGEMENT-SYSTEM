@@ -12,7 +12,7 @@ public class Students {
     this.email=email;
    }
 
-   public void displaysthdent(){
+   public void displaystudent(){
           
         System.out.println("Student Id : "+this.sid);
         System.out.println("Studdent Name : "+this.sname);

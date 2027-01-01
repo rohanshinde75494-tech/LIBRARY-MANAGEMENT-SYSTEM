@@ -87,7 +87,7 @@ public class Library {
 
 
         for(Students s : student){
-            System.out.println(s);
+            s.displaystudent();
             System.out.println("======================================");
         }
      }
@@ -112,7 +112,7 @@ public class Library {
                 if(b.getbookid()==bookid){
                     
                         foundbook=b;
-                        return;
+                        break;
                 }
             }
             if(foundbook==null){

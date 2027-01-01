@@ -43,7 +43,14 @@ public class main {
                      lib.DeleteBook(db);
              break;
              case 5 : System.out.println("Register student selected : ");
-            break;
+             break;
+             case 6 : System.out.println("View All Students Selected ");
+                      lib.viewallstudents();
+             break;
+             case 7 : System.out.println("Issue Book Selected ");
+             break;
+
+
         }
         
         if(n==1){
@@ -61,10 +68,17 @@ public class main {
                 int sid =sc.nextInt();
                 System.out.print("Enter Student Name : ");
                 String sname = sc.next();
-                System.out.println("Enter Student Email : ");
+                System.out.print("Enter Student Email : ");
                 String email =sc.next();
                 Students s=new Students(sid,sname,email);
                 lib.regstudent(s);
+             }
+             if(n==7){
+                System.out.print("Enter Book id : ");
+                int bid=sc.nextInt();
+                System.out.print("Enter Student Id : ");
+                int sid = sc.nextInt();
+                lib.issuebook(sid,bid);
              }
 
         }

@@ -9,6 +9,7 @@ public class Book {
         this.bookid=bookid;
         this.bookname=bookname;
         this.authorname=authorname;
+        this.isAvailable=true;
         
     }
 
@@ -45,7 +46,7 @@ public class Book {
         System.out.println("Book Name : "+this.bookname);
         System.out.println("Author Name : "+this.authorname);
         if(isAvailable==true){
-            System.out.println("Book Statue : Avaliable");
+            System.out.println("Book Status : Avaliable");
         }
         else{
             System.out.println("Book Status : Issued");
