@@ -36,9 +36,11 @@ public class main {
                      System.out.print("Enter Book id : ");
                      int sb=sc.nextInt();
                      lib.searchBook(sb);
-
-
             break;
+            case 4 : System.out.println("Delete Book Selected ");
+                     System.out.println("Enter Book Id : ");
+                     int db=sc.nextInt();
+                     lib.DeleteBook(db);
         }
         
         if(n==1){
