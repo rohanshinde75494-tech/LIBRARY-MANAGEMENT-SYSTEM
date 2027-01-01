@@ -21,11 +21,14 @@ public class Library {
       }
 
       public void searchBook(int n){
+       // Book foundbook=null;
        boolean found=true;
        for(Book i : book){
         if(i.getbookid()==n){
             System.out.println("the book is found having book ID : "+i.getbookid());
+            i.displaybook();
             found=false;
+            //foundbook=i;
             break;
         }
    

@@ -1,8 +1,7 @@
 import java.util.*;
 
 import LIBRARY.*;
-import LIBRARY.Book;
-import LIBRARY.Library;
+
 
 public class main {
     public static void main(String[] args) {
@@ -33,6 +32,13 @@ public class main {
             case 2 : System.out.println("View All Books Selected");
                      lib.viewAllBooks();
             break;
+            case 3 : System.out.println("Search Book Selected ");
+                     System.out.print("Enter Book id : ");
+                     int sb=sc.nextInt();
+                     lib.searchBook(sb);
+
+
+            break;
         }
         
         if(n==1){
@@ -44,9 +50,7 @@ public class main {
             String aname=sc.next();
             Book b=new Book(bid,bname,aname);
             lib.addBook(b);
-
-
-        }
+            }
 
         }
         while(n!=10);
