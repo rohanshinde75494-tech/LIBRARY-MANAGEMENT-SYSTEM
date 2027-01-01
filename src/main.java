@@ -38,9 +38,12 @@ public class main {
                      lib.searchBook(sb);
             break;
             case 4 : System.out.println("Delete Book Selected ");
-                     System.out.println("Enter Book Id : ");
+                     System.out.print("Enter Book Id : ");
                      int db=sc.nextInt();
                      lib.DeleteBook(db);
+             break;
+             case 5 : System.out.println("Register student selected : ");
+            break;
         }
         
         if(n==1){
@@ -53,6 +56,16 @@ public class main {
             Book b=new Book(bid,bname,aname);
             lib.addBook(b);
             }
+            if(n==5){
+                System.out.print("Enter student ID : ");
+                int sid =sc.nextInt();
+                System.out.print("Enter Student Name : ");
+                String sname = sc.next();
+                System.out.println("Enter Student Email : ");
+                String email =sc.next();
+                Students s=new Students(sid,sname,email);
+                lib.regstudent(s);
+             }
 
         }
         while(n!=10);

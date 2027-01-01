@@ -6,7 +6,7 @@ public class Students {
     private String email;
    private int issuedbooks=0;
 
-   Students(int sid,String sname,String email){
+ public   Students(int sid,String sname,String email){
     this.sid=sid;
     this.sname=sname;
     this.email=email;
